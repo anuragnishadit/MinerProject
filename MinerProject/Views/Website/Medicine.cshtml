@@ -1,0 +1,164 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_WebsiteLayout";
+}
+<style>
+  body {
+    background: var(--pink-color--);
+        }
+  </style>
+<section class="popular-medicines-section">
+        <div class="section-content">
+            <h2 class="section-title">Popular Medicines</h2>
+            <p class="section-description">Top-selling and most-trusted health products available now.</p>
+       
+        </div>
+    </section>
+<a asp-controller="Website" asp-action="BookNowData" style="color:darkred;text-decoration:none;font-weight:bold;margin-left:50%;font-size:25px;">ShowData</a>
+<br/>
+@TempData["msg"]
+    <section class="card-container">
+    
+        <div class="card">
+            <img src="~/images/medicine1.png" alt="Paracetamol">
+            <div class="card-body">
+                <h5 class="card-title">Paracetamol</h5>
+                <p class="card-text">₹21.42 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine2.webp" alt="Amoxicillin">
+            <div class="card-body">
+                <h5 class="card-title">Amoxicillin</h5>
+                <p class="card-text">₹146.54 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine3.png" alt="Ibuprofen">
+            <div class="card-body">
+                <h5 class="card-title">Ibuprofen</h5>
+                <p class="card-text">₹39.17 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine4.webp" alt="Vitamin C">
+            <div class="card-body">
+                <h5 class="card-title">Vitamin C</h5>
+                <p class="card-text">₹128.14 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine5.png" alt="Cough Syrup">
+            <div class="card-body">
+                <h5 class="card-title">Cough Syrup</h5>
+                <p class="card-text">₹119.25 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine6.png" alt="Aspirin">
+            <div class="card-body">
+                <h5 class="card-title">Aspirin</h5>
+                <p class="card-text">₹48.98 (20% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine7.webp" alt="Cetirizine">
+            <div class="card-body">
+                <h5 class="card-title">Cetirizine</h5>
+                <p class="card-text">₹31.18 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine8.webp" alt="Multivitamin">
+            <div class="card-body">
+                <h5 class="card-title">Multivitamin</h5>
+                <p class="card-text">₹315.60 (57% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine9.png" alt="Antacid">
+            <div class="card-body">
+                <h5 class="card-title">Antacid</h5>
+                <p class="card-text">₹114.68 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine10.png" alt="Pain Relief Spray">
+            <div class="card-body">
+                <h5 class="card-title">Pain Relief Spray</h5>
+                <p class="card-text">₹175.20 (20% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine11.png" alt="Antiseptic Cream">
+            <div class="card-body">
+                <h5 class="card-title">Antiseptic Cream</h5>
+                <p class="card-text">₹319.20 (5% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine12.png" alt="Glucometer">
+            <div class="card-body">
+                <h5 class="card-title">Glucometer</h5>
+                <p class="card-text">₹469.60 (41% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine13.jpg" alt="Hand Sanitizer">
+            <div class="card-body">
+                <h5 class="card-title">Hand Sanitizer</h5>
+                <p class="card-text">₹105.60 (16% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine14.webp" alt="Bandages">
+            <div class="card-body">
+                <h5 class="card-title">Bandages</h5>
+                <p class="card-text">₹196.88 (30% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine15.png" alt="Thermometer">
+            <div class="card-body">
+                <h5 class="card-title">Thermometer</h5>
+                <p class="card-text">₹105.22 (57% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine16.png" alt="Face Mask">
+            <div class="card-body">
+                <h5 class="card-title">Face Mask</h5>
+                <p class="card-text">₹90.00 (64% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+    </section>
+    <br/>
+    <script>
+        const menu = document.getElementById('nav-menu');
+        const openBtn = document.getElementById('menu-open-button');
+        const closeBtn = document.getElementById('menu-close-button');
+        openBtn.addEventListener('click', () => {
+          menu.classList.add('active');
+        });
+        closeBtn.addEventListener('click', () => {
+          menu.classList.remove('active');
+        });
+    </script>

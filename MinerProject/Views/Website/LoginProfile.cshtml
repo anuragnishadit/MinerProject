@@ -1,0 +1,40 @@
+﻿@model System.Data.DataTable;
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_WebsiteLayout";
+    System.Data.DataRow row = Model.Rows[0];
+}
+<h1 align="center" style="color:brown; font-weight:bold;">User Current Login Profile</h1>
+<br />
+<br />
+
+<form asp-action="LoginProfile">
+    <div class="container">
+        <br />
+        <h2 align="center" style="color:darkgreen; font-weight:100;">Current User Login :- @ViewBag.user</h2>
+        <br />
+        <div class="mb-3 form-control">
+            User Name :- @row["name"]
+        </div>
+        <div class="mb-3 form-control">
+            User Email :- @row["email"]
+        </div>
+        <div class="mb-3 form-control">
+            User Password :- @row["password"]
+        </div>
+        <div class="mb-3 form-control">
+            User ConfirmPassword :- @row["confirmpassword"]
+        </div>
+
+        <br />
+        <button class="btn btn-danger"><a asp-controller="Website" asp-action="Logout" style="text-decoration:none; color:white;font-weight:bold;">Logout</a></button>
+        <button class="btn btn-danger"><a asp-controller="Website" asp-action="ChangePassword" style="text-decoration:none; color:white;font-weight:bold;">ChangePassword</a></button>
+        <button class="btn btn-danger"><a asp-controller="Website" asp-action="Medicine" style="text-decoration:none; color:white;font-weight:bold;">Continue Shopping</a></button>
+    </div>
+    <br />
+
+</form>
+<br />
+<br />

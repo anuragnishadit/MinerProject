@@ -1,0 +1,45 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_WebsiteLayout";
+}
+    <style>
+        body{
+          background: var(--primary-color);
+        }
+    </style>
+
+    <main>
+        <div class="container">
+            <section class="about">
+                <div class="about-image">
+                    <img src="~/images/About.jpg" alt="About">
+                </div>
+                <div class="about-content">
+                    <h2>This Is A Medical Store =></h2>
+                    <p>
+                        Our online medical store provides a wide range of authentic medicines, wellness products, and healthcare essentials.
+                        We are dedicated to making healthcare more accessible and affordable for everyone. With our easy-to-use platform and quick delivery service,
+                        you can order trusted medical products right from the comfort of your home.
+                    </p>
+                    <a href="#" class="read-more">Read More</a>
+                </div>
+            </section>
+        </div>
+    </main>
+    <br/>
+    
+    <script>
+    const menuOpen = document.getElementById('menu-open-button');
+    const menuClose = document.getElementById('menu-close-button');
+    const navMenu = document.getElementById('nav-menu');
+    menuOpen.addEventListener('click', () => {
+      navMenu.classList.add('active');
+    });
+
+    menuClose.addEventListener('click', () => {
+      navMenu.classList.remove('active');
+    });
+    </script>
+

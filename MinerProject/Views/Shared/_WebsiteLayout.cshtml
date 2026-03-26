@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Medical Store</title>
+    <link rel="stylesheet" href="~/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo"><h2 class="logo-text">MedicalStore</h2></a>
+            <ul class="nav-menu" id="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li><a asp-controller="Website" asp-action="Index" class="nav-link">Home</a></li>
+                <li><a asp-controller="Website" asp-action="About" class="nav-link">About Us</a></li>
+                <li><a asp-controller="Website" asp-action="Medicine" class="nav-link">Medicine</a></li>
+                <li><a <a asp-controller="Website" asp-action="Contact" class="nav-link">Contact Us</a></li>
+                <li><a <a asp-controller="Website" asp-action="SignUp" class="nav-link">Register</a></li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+   @RenderBody()
+
+    <footer class="footer-section">
+        <div class="section-content">
+            <p class="copyright-text">© 2025 Medical Store . Designed by Anurag Nishad & Rahul .</p>
+            <div class="social-link-list">
+                <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            <p class="policy-text">
+                <a href="#" class="policy-link">Privacy Policy</a>
+                <span class="separator">•</span>
+                <a href="#" class="policy-link">Refund Policy</a>
+            </p>
+        </div>
+    </footer>
+  </body>
+</html>

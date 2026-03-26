@@ -1,0 +1,73 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Medical Store</title>
+    <link rel="stylesheet" href="~/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo"><h2 class="logo-text">MedicalStore</h2></a>
+            <ul class="nav-menu" id="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li><a asp-controller="Website" asp-action="Index" class="nav-link">Home</a></li>
+                <li><a asp-controller="Website" asp-action="About" class="nav-link">About Us</a></li>
+                <li><a asp-controller="Website" asp-action="Medicine" class="nav-link">Medicine</a></li>
+                <li><a <a asp-controller="Website" asp-action="Contact" class="nav-link">Contact Us</a></li>
+                <li><a <a asp-controller="Website" asp-action="SignUp" class="nav-link">Sign Up</a></li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="login-container">
+            <h1 style="color:darkred;margin-left:35%">Login</h1>
+            <br/>
+           <form method="post" asp-action="Logincode">
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="mb-3">
+                    <label  class="form-label">Password</label>
+                    <input type="password" class="form-control" name="password" placeholder="Enter your password"
+                           required>
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class="btn">Login</button>
+                </div>
+                <p class="text-center mt-3">
+                    Don't have an account ? <a asp-controller="Website" asp-action="SignUp">Sign Up</a>
+                </p>
+            </form>
+        </div>
+    </main>
+    <script>
+        const openBtn = document.getElementById('menu-open-button');
+        const closeBtn = document.getElementById('menu-close-button');
+        const navMenu = document.getElementById('nav-menu');
+        openBtn.addEventListener('click', () => navMenu.classList.add('active'));
+        closeBtn.addEventListener('click', () => navMenu.classList.remove('active'));
+    </script>
+    </body>
+    </html>

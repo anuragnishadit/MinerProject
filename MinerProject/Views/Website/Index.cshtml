@@ -1,0 +1,130 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_WebsiteLayout";
+}
+    <main>
+        <section class="hero-section">
+            <div class="section-content">
+                <div class="hero-details">
+                    <h2 class="title">Best Medical Store</h2>
+                    <h3 class="subtitle">Fast service • Trusted brands • Home delivery available!</h3>
+                    <p class="description">
+                        Get all types of medicines, health products, and essentials at affordable prices.
+                    </p>
+                    <div class="buttons">
+                        <a asp-controller="Website" asp-action="Medicine" class="button order-now">Order Now</a>
+                        <a asp-controller="Website" asp-action="Contact" class="button contact-us">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="~/images/medicines.png" alt="Medicines" class="hero-image" />
+                </div>
+            </div>
+        </section>
+        <section class="services-section">
+            <div class="section-content">
+                <h2 class="section-title">Our Medical Services</h2>
+                <p class="section-description">We provide comprehensive healthcare solutions to meet your medical needs.</p>
+                <div class="service-list">
+                    <div class="service-item">
+                        <i class="fa-solid fa-truck-medical"></i>
+                        <h3>Fast Delivery</h3>
+                        <p>Get your medicines delivered to your doorstep within hours.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fa-solid fa-prescription-bottle-medical"></i>
+                        <h3>Prescription Medicines</h3>
+                        <p>Upload your doctor’s prescription and order genuine medicines safely.</p>
+                    </div>
+                    <div class="service-item">
+                        <i class="fa-solid fa-user-nurse"></i>
+                        <h3>Health Consultation</h3>
+                        <p>Chat with our certified pharmacists for medicine advice and dosage guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="popular-medicines-section">
+            <div class="section-content">
+                <h2 class="section-title">Popular Medicines</h2>
+                <p class="section-description">Top-selling and most-trusted health products available now.</p>
+            </div>
+        </section>
+    </main>
+    <section class="card-container">
+        <div class="card">
+            <img src="~/images/medicine1.png" alt="Paracetamol">
+            <div class="card-body">
+                <h5 class="card-title">Paracetamol</h5>
+                <p class="card-text">₹21.42 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine2.webp" alt="Amoxicillin">
+            <div class="card-body">
+                <h5 class="card-title">Amoxicillin</h5>
+                <p class="card-text">₹146.54 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine3.png" alt="Ibuprofen">
+            <div class="card-body">
+                <h5 class="card-title">Ibuprofen</h5>
+                <p class="card-text">₹39.17 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine4.webp" alt="Vitamin C">
+            <div class="card-body">
+                <h5 class="card-title">Vitamin C</h5>
+                <p class="card-text">₹128.14 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine5.png" alt="Cough Syrup">
+            <div class="card-body">
+                <h5 class="card-title">Cough Syrup</h5>
+                <p class="card-text">₹119.25 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine6.png" alt="Aspirin">
+            <div class="card-body">
+                <h5 class="card-title">Aspirin</h5>
+                <p class="card-text">₹48.98 (20% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine7.webp" alt="Cetirizine">
+            <div class="card-body">
+                <h5 class="card-title">Cetirizine</h5>
+                <p class="card-text">₹31.18 (25% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="~/images/medicine8.webp" alt="Multivitamin">
+            <div class="card-body">
+                <h5 class="card-title">Multivitamin</h5>
+                <p class="card-text">₹315.60 (57% OFF)</p>
+                <a asp-controller="Website" asp-action="BookNow" class="btn">Book Now</a>
+            </div>
+        </div>
+    </section>
+    <br/>
+     <script>
+        const menuOpenBtn = document.getElementById("menu-open-button");
+        const menuCloseBtn = document.getElementById("menu-close-button");
+        const navMenu = document.getElementById("nav-menu");
+        menuOpenBtn.addEventListener("click", () => navMenu.classList.add("active"));
+        menuCloseBtn.addEventListener("click", () => navMenu.classList.remove("active"));
+
+</script>

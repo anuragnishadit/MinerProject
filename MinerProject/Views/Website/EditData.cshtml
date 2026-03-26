@@ -1,0 +1,36 @@
+﻿@model System.Data.DataTable;
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "_WebsiteLayout";
+    System.Data.DataRow row = Model.Rows[0];
+}
+<br/>
+<br/>
+<br/>
+<h1 align="center" style="font-size:40px;font-weight: bold;color: darkred;">Update Table in Data</h1>
+
+<div class="main" align="center">
+    <form method="post" asp-action="UpDateData">
+        <input type="hidden" name="id" value="@row["id"]" />
+        <div class="container">
+            
+
+            <br />
+            <input type="text"  class="form-control" name="name"  value="@row["name"]">
+            <br />
+            <input type="email"  class="form-control" name="email"  value="@row["email"]">
+            <br />
+
+            <input type="password"  class="form-control" name="password"  value="@row["password"]">
+
+            <br />
+            <input type="password"  class="form-control" name="confirmpassword"  value="@row["confirmpassword"]">
+            <br />
+            <button type="submit" class="btn btn-primary" style="color:brown;font-weight:bold;">Submit</button>
+
+            @TempData["msg"]
+        </div>
+    </form>
+</div>

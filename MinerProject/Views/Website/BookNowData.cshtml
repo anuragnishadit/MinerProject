@@ -1,0 +1,70 @@
+﻿@model System.Data.DataTable;
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Medical Store</title>
+    <link rel="stylesheet" href="~/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar section-content">
+            <a href="#" class="nav-logo"><h2 class="logo-text">MedicalStore</h2></a>
+            <ul class="nav-menu" id="nav-menu">
+                <button id="menu-close-button" class="fas fa-times"></button>
+                <li><a asp-controller="Website" asp-action="Index" class="nav-link">Home</a></li>
+                <li><a asp-controller="Website" asp-action="About" class="nav-link">About Us</a></li>
+                <li><a asp-controller="Website" asp-action="Medicine" class="nav-link">Medicine</a></li>
+                <li><a <a asp-controller="Website" asp-action="Contact" class="nav-link">Contact Us</a></li>
+                <li><a <a asp-controller="Website" asp-action="SignUp" class="nav-link">Register</a></li>
+            </ul>
+            <button id="menu-open-button" class="fas fa-bars"></button>
+        </nav>
+    </header>
+    <br />
+    <br />
+    <br />
+    <br />
+    <h1 align="center" style="color:brown;font-weight:bold;">BookNow Data In Table</h1>
+    <br />
+    <table align="center" border="1" class="table table-bordered table-hover" style="margin-left:8%;">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Address</th>
+            <th>Payment</th>
+        </tr>
+        @foreach (System.Data.DataRow row in Model.Rows)
+        {
+            <tr>
+                <td>@row["id"]</td>
+                <td>@row["name"]</td>
+                <td>@row["phone"]</td>
+                <td>@row["email"]</td>
+                <td>@row["product"]</td>
+                <td>@row["quantity"]</td>
+                <td>@row["address"]</td>
+                <td>@row["payment"]</td>
+
+            </tr>
+        }
+    </table>
+
+    <br />
+    <br />
+    <br />
+</body>
+</html>
